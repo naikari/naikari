@@ -6,8 +6,8 @@
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>33.816000</x>
-  <y>-183.824000</y>
+  <x>130.748870</x>
+  <y>-155.853321</y>
  </pos>
  <assets>
   <asset>Liwia</asset>
@@ -17,6 +17,13 @@
   <jump target="Alpha Virginis">
    <autopos/>
    <express/>
+  </jump>
+  <jump target="Epsilon Virginis">
+   <autopos/>
+   <express/>
+  </jump>
+  <jump target="Gamma Virginis">
+   <autopos/>
   </jump>
  </jumps>
 </ssys>

@@ -6,8 +6,8 @@
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>6.403840</x>
-  <y>-226.100160</y>
+  <x>200.997710</x>
+  <y>-130.252580</y>
  </pos>
  <assets>
   <asset>Kikero</asset>
@@ -18,9 +18,9 @@
    <autopos/>
    <express/>
   </jump>
-  <jump target="Zeeman">
+  <jump target="Iota Virginis">
    <autopos/>
-   <exitonly/>
+   <hidden/>
   </jump>
  </jumps>
  <asteroids>
