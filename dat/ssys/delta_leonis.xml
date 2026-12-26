@@ -16,9 +16,11 @@
   </jump>
   <jump target="Epsilon Sextantis">
    <autopos/>
+   <express/>
   </jump>
   <jump target="Gamma Leonis">
    <autopos/>
+   <express/>
   </jump>
  </jumps>
 </ssys>

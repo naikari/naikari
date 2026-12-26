@@ -16,9 +16,11 @@
   </jump>
   <jump target="Delta Leonis">
    <autopos/>
+   <express/>
   </jump>
   <jump target="Delta Sextantis">
    <autopos/>
+   <express/>
   </jump>
  </jumps>
 </ssys>
