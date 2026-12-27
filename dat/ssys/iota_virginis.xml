@@ -11,6 +11,9 @@
  </pos>
  <assets/>
  <jumps>
+  <jump target="Alpha Lyncis">
+   <autopos/>
+  </jump>
   <jump target="Alpha Virginis">
    <autopos/>
    <hidden/>
