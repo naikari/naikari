@@ -351,8 +351,8 @@ end
 function timer_killer(victim)
    local killer = pilot.add("Pirate Vendetta", "Pirate",
          system.get("Alpha Virginis"), nil, {naked=true})
-   killer:outfitAdd("Exacorp ET-300 APU")
-   killer:outfitAdd("Exacorp HS-300 Engine")
+   killer:outfitAdd("Intek Prometheus 3202 APU")
+   killer:outfitAdd("Flex Cyclone 300X Engine")
    killer:outfitAdd("Patchwork Light Hull")
    killer:outfitAdd("FK27-S Katana Gun", 4)
    killer:outfitAdd("FRS60-U Stinger Rocket Gun", 2)
