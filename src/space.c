@@ -1243,6 +1243,8 @@ void space_update( const double dt )
       dmg.damage = cur_system->nebu_volatility * dt;
       dmg.penetration = 1.; /* Full penetration. */
       dmg.disable = 0.;
+      dtype_raw(dmg.type, &dmg.shield_pct, &dmg.armor_pct, &dmg.knockback_pct,
+            &dmg.recoil_pct);
 
       /* Damage pilots in volatile systems. */
       pilot_stack = pilot_getAll();
@@ -1439,6 +1441,8 @@ void space_init( const char* sysname )
          dmg.damage = cur_system->nebu_volatility;
          dmg.penetration = 1.; /* Full penetration. */
          dmg.disable = 0.;
+         dtype_raw(dmg.type, &dmg.shield_pct, &dmg.armor_pct,
+               &dmg.knockback_pct, &dmg.recoil_pct);
 
          dtype_calcDamage(&dshield, &darmor, NULL, NULL, 1., &dmg,
                &player.p->stats);
