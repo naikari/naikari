@@ -1663,8 +1663,10 @@ double pilot_hit(Pilot* p, const Solid* w, const pilotId_t shooter,
    }
 
    /* Apply shield/armor dynamo boosts. */
-   p->energy += tdshield * CLAMP(0., 1., p->stats.shield_dynamo);
-   p->energy += tdarmour * CLAMP(0., 1., p->stats.armour_dynamo);
+   if (tdshield > 0.)
+      p->energy += tdshield * CLAMP(0., 1., p->stats.shield_dynamo);
+   if (tdarmour > 0.)
+      p->energy += tdarmour * CLAMP(0., 1., p->stats.armour_dynamo);
 
    /* Apply absorb dynamo boost. This requires reverse-engineering what
     * the total absorb modification was in the case of shield and armor,
