@@ -1,23 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Liwian Shipyards">
  <pos>
-  <x>1375.099180</x>
-  <y>17073.022056</y>
+  <x>-14877.382275</x>
+  <y>-1255.314062</y>
  </pos>
  <GFX>
   <space>station-shipyard.webp</space>
   <exterior>citadel.webp</exterior>
  </GFX>
+ <presence>
+  <faction>Empire</faction>
+  <value>2.000000</value>
+  <range>0</range>
+ </presence>
  <general>
   <class>M</class>
-  <population>0</population>
+  <population>7000</population>
   <services>
    <land/>
    <refuel/>
    <outfits/>
    <shipyard/>
-   <uninhabited/>
   </services>
+  <commodities/>
  </general>
  <tech>
   <item>Bad Cores</item>
