@@ -17,6 +17,7 @@
   </jump>
   <jump target="Zeta Leonis">
    <autopos/>
+   <express/>
   </jump>
  </jumps>
 </ssys>

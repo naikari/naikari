@@ -6,12 +6,12 @@
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>1213.905600</x>
-  <y>814.236800</y>
+  <x>-648.878400</x>
+  <y>637.980800</y>
  </pos>
  <assets/>
  <jumps>
-  <jump target="Alpha Scorpii">
+  <jump target="Alpha Velorum">
    <autopos/>
   </jump>
   <jump target="Beta Sagittae">

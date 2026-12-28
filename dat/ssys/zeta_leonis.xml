@@ -13,12 +13,14 @@
  <jumps>
   <jump target="Alpha Leonis">
    <autopos/>
+   <express/>
   </jump>
   <jump target="Epsilon Leonis">
    <autopos/>
   </jump>
   <jump target="Eta Leonis">
    <autopos/>
+   <express/>
   </jump>
  </jumps>
 </ssys>

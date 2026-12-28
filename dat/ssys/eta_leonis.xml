@@ -11,11 +11,16 @@
  </pos>
  <assets/>
  <jumps>
+  <jump target="Beta Crateris">
+   <autopos/>
+   <express/>
+  </jump>
   <jump target="Theta Leonis">
    <autopos/>
   </jump>
   <jump target="Zeta Leonis">
    <autopos/>
+   <express/>
   </jump>
  </jumps>
 </ssys>

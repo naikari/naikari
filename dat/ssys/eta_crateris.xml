@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ssys name="Eta Crateris">
+ <general>
+  <radius>10000.000000</radius>
+  <stars>400</stars>
+  <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
+ </general>
+ <pos>
+  <x>65.000000</x>
+  <y>989.286080</y>
+ </pos>
+ <assets/>
+ <jumps>
+  <jump target="Theta Crateris">
+   <autopos/>
+  </jump>
+  <jump target="Zeta Crateris">
+   <autopos/>
+  </jump>
+ </jumps>
+</ssys>
