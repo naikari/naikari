@@ -70,7 +70,7 @@ local weapons_needed_text = _([["It looks like you've got plenty of cargo capaci
 
 local enough_space_text = _([["It looks like you're ready! For this mission, we'll be going into space; I will be joining you on your ship. When you're ready, press the #bTake Off button#0. Make sure you still have weapons and enough cargo capacity when you do so!"]])
 
-local overlay_text = _([["It's been awhile since I've been in space," Ian mumbles somewhat nervously. "Alright, the reason we're here is I need you to mine some Gold for me. Of course, I could buy it from the Commodity Exchange, but there happens to be a safe pure Gold asteroid field in this system, and that will be much cheaper than buying it. It'll go off without a hitch! That's right, it's perfectly safe, just like always says. Perfectly safe.
+local overlay_text = _([["It's been awhile since I've been in space," Ian mumbles somewhat nervously. "Alright, the reason we're here is I need you to mine some Gold for me. Of course, I could buy it from the Commodity Exchange, but there happens to be a safe pure Gold asteroid field in this system, and that will be much cheaper than buying it. It'll go off without a hitch! That's right, it's perfectly safe, just like he always says. Perfectly safe.
 
 "I've marked the asteroid field on your ship's overlay map. Could you press {overlaykey} to open your overlay map so I can show you, please?"]])
 
