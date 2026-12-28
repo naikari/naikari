@@ -6,8 +6,8 @@
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>-118.700000</x>
-  <y>2.766667</y>
+  <x>61.012000</x>
+  <y>127.182667</y>
  </pos>
  <assets/>
  <jumps>
@@ -15,8 +15,9 @@
    <autopos/>
    <express/>
   </jump>
-  <jump target="Epsilon Sextantis">
+  <jump target="Eta Sextantis">
    <autopos/>
+   <rdr_range_mod>-90.000000</rdr_range_mod>
   </jump>
   <jump target="Eta Virginis">
    <autopos/>

@@ -6,17 +6,16 @@
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>244.521120</x>
-  <y>-81.692533</y>
+  <x>344.745120</x>
+  <y>-92.060533</y>
  </pos>
  <assets/>
  <jumps>
-  <jump target="Alpha Lyncis">
-   <autopos/>
-  </jump>
   <jump target="Alpha Virginis">
    <autopos/>
-   <hidden/>
+  </jump>
+  <jump target="Delta Lyncis">
+   <autopos/>
   </jump>
  </jumps>
 </ssys>

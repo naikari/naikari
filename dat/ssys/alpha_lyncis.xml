@@ -6,15 +6,15 @@
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>368.000000</x>
-  <y>-75.500000</y>
+  <x>236.672000</x>
+  <y>-453.932000</y>
  </pos>
  <assets/>
  <jumps>
   <jump target="Beta Lyncis">
    <autopos/>
   </jump>
-  <jump target="Iota Virginis">
+  <jump target="Theta Velorum">
    <autopos/>
   </jump>
  </jumps>
