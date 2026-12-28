@@ -53,7 +53,7 @@ local accept_text = _([["Excellent! I look forward to working with you.
 
 "All I need you to do is buy 10 kt of Food on my behalf." There is an awkward pause as you wonder if you have enough credits to pay for that. Ian breaks the silence "Ah, of course, {player}, you're new to this, aren't you? Buying your first ship really digs into your wallet! So how about I pay some of your fee in advance, say, {advance}?" He pulls out a credit chip and hands it to you. "That should help you out. I was once like you: short on credits, but excited, owning my first…" He goes silent for a moment. "Ah, sorry, I got lost in thought there. Well, it was a long time ago.
 
-"You can buy the Food from the #bCommodity Exchange#0. Once you've picked it up, return here so we can transfer the Food to my storage unit."]])
+"You can buy the Food from the #bCommodity Exchange#0. I'll be waiting here in case you need any help. Once you've picked it up, return here so we can transfer the Food to my storage unit."]])
 
 local reminder_text = _([[You ask Ian what cargo it was that he needed again, apologizing for forgetting already. "Oh, that's no problem!" he assures you. "It's 10 kt of Food. You should be able to find it at the #bCommodity Exchange#0. Let me know when you have it!"]])
 
