@@ -11,9 +11,11 @@
  </pos>
  <assets/>
  <jumps>
+  <jump target="Alpha Sagittae">
+   <autopos/>
+  </jump>
   <jump target="Theta Leonis">
    <autopos/>
-   <express/>
   </jump>
  </jumps>
 </ssys>

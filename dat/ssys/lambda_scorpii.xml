@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ssys name="Lambda Scorpii">
+ <general>
+  <radius>10000.000000</radius>
+  <stars>400</stars>
+  <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
+ </general>
+ <pos>
+  <x>1822.918080</x>
+  <y>1098.903733</y>
+ </pos>
+ <assets/>
+ <jumps>
+  <jump target="Kappa Scorpii">
+   <autopos/>
+  </jump>
+ </jumps>
+</ssys>

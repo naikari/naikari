@@ -13,11 +13,9 @@
  <jumps>
   <jump target="Theta Leonis">
    <autopos/>
-   <express/>
   </jump>
   <jump target="Zeta Leonis">
    <autopos/>
-   <express/>
   </jump>
  </jumps>
 </ssys>

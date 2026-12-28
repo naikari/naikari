@@ -13,11 +13,9 @@
  <jumps>
   <jump target="Eta Leonis">
    <autopos/>
-   <express/>
   </jump>
   <jump target="Iota Leonis">
    <autopos/>
-   <express/>
   </jump>
  </jumps>
 </ssys>
