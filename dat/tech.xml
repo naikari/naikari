@@ -738,6 +738,10 @@
  <tech name="Ships: Basic">
   <item>Llama</item>
  </tech>
+ <tech name="Ships: Recreation">
+  <item>Llama</item>
+  <item>Gawain</item>
+ </tech>
  <tech name="Ships: Cargo">
   <item>Llama</item>
   <item>Quicksilver</item>
@@ -745,5 +749,24 @@
   <item>Mule</item>
   <item>Rhino</item>
   <item>Elephant</item>
+ </tech>
+ <tech name="Ships: Combat Exacorp">
+  <item>Llama</item>
+  <item>Hyena</item>
+ </tech>
+ <tech name="Ships: Combat Crimson Corporation">
+  <item>Vendetta</item>
+  <item>Ancestor</item>
+  <item>Phalanx</item>
+  <item>Vigilance</item>
+  <item>Legion</item>
+ </tech>
+ <tech name="Ships: Combat Coalition">
+  <item>Ships: Combat Crimson Corporation</item>
+  <item>Coälition Vendetta</item>
+  <item>Coälition Ancestor</item>
+  <item>Coälition Phalanx</item>
+  <item>Coälition Vigilance</item>
+  <item>Coälition Legion</item>
  </tech>
 </Techs>
