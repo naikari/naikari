@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ssys name="Alpha Leonis">
  <general>
-  <radius>10000.000000</radius>
+  <radius>30000.000000</radius>
   <stars>400</stars>
   <nebula volatility="0.000000" hue="0.000000">0.000000</nebula>
  </general>
@@ -9,7 +9,9 @@
   <x>642.633111</x>
   <y>571.219778</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Kaisar</asset>
+ </assets>
  <jumps>
   <jump target="Beta Leonis">
    <autopos/>

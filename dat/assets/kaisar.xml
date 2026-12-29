@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Kaisar">
+ <pos>
+  <x>11792.032335</x>
+  <y>10930.816490</y>
+ </pos>
+ <GFX>
+  <space>K05.webp</space>
+  <exterior>city1.webp</exterior>
+ </GFX>
+ <presence>
+  <faction>Empire</faction>
+  <value>100.000000</value>
+  <range>5</range>
+ </presence>
+ <general>
+  <class>K</class>
+  <population>16000000000</population>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <commodity/>
+  </services>
+  <commodities/>
+ </general>
+</asset>
