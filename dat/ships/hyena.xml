@@ -6,7 +6,7 @@
  <sound>engine</sound>
  <class>Interceptor</class>
  <rdr_scale>1</rdr_scale>
- <price>40000</price>
+ <price>80000</price>
  <time_mod>0.75</time_mod>
  <trail_generator x="-3" y="13" h="0">nebula</trail_generator>
  <trail_generator x="-3" y="-13" h="0">nebula</trail_generator>
