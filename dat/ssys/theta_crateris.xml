@@ -13,7 +13,7 @@
  <jumps>
   <jump target="Alpha Eridani">
    <autopos/>
-   <rdr_range_mod>-95.000000</rdr_range_mod>
+   <rdr_range_mod>-90.000000</rdr_range_mod>
   </jump>
   <jump target="Eta Crateris">
    <autopos/>
