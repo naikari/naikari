@@ -346,10 +346,10 @@ static int player_newMake (void)
    if (player_newShip( ship, shipname, 0, (shipname==NULL) ? 0 : 1 ) == NULL) {
       return -1;
    }
-   start_position( &x, &y );
-   vect_cset( &player.p->solid->pos, x, y );
-   vectnull( &player.p->solid->vel );
-   player.p->solid->dir = RNGF() * 2.*M_PI;
+   start_position(&x, &y);
+   vect_cset(&player.p->solid->pos, x, y);
+   vectnull(&player.p->solid->vel);
+   start_direction(&player.p->solid->dir);
    space_init( start_system() );
 
    /* Set player speed to default 1 */

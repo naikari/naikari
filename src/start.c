@@ -36,6 +36,7 @@ typedef struct ndata_start_s {
    char *system; /**< Starting system. */
    double x; /**< Starting X position. */
    double y; /**< Starting Y position. */
+   double dir; /**< Starting direction in degrees. */
    char *mission; /**< Starting mission. */
    char *event; /**< Starting event. */
 } ndata_start_t;
@@ -97,10 +98,11 @@ int start_load (void)
                do {
                   xml_onlyNodes(tmp);
                   /** system name, @todo percent chance */
-                  xmlr_strd( tmp, "name", start_data.system );
+                  xmlr_strd(tmp, "name", start_data.system);
                   /* position */
-                  xmlr_float( tmp, "x", start_data.x );
-                  xmlr_float( tmp, "y", start_data.y );
+                  xmlr_float(tmp, "x", start_data.x);
+                  xmlr_float(tmp, "y", start_data.y);
+                  xmlr_float(tmp, "dir", start_data.dir);
                   WARN(_("'%s' has unknown system node '%s'."), START_DATA_PATH, tmp->name);
                } while (xml_nextNode(tmp));
                continue;
@@ -232,6 +234,16 @@ void start_position( double *x, double *y )
 {
    *x = start_data.x;
    *y = start_data.y;
+}
+
+
+/**
+ * @brief Gets the starting direction of the player.
+ *    @param[out] dir Starting direction in radians.
+ */
+void start_direction(double *dir)
+{
+   *dir = start_data.dir * M_PI / 180.;
 }
 
 

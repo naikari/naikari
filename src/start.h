@@ -26,6 +26,7 @@ unsigned int start_credits (void);
 ntime_t start_date (void);
 const char* start_system (void);
 void start_position( double *x, double *y );
+void start_direction(double *dir);
 const char* start_mission (void);
 const char* start_event (void);
 

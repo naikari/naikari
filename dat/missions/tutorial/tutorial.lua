@@ -90,23 +90,23 @@ local intro_text  = _([["Welcome to space, {player}, and congratulations on your
 
 local movement_text = _([["Now, so that your test flight goes as smoothly as possible, I will explain the controls of your state-of-the art Exacorp starship! There are two basic modes: keyboard flight, and mouse flight.
 
-"To move via keyboard flight, rotate your ship with {leftkey} and {rightkey}, and thrust to move your ship forward with {accelkey}. You can also use {reversekey} to rotate your ship to the direction opposite of your current movement, which can be useful for bringing your vessel to a stop.
+"To use keyboard flight, all you have to do is rotate with {leftkey} and {rightkey} and thrust with {accelkey}. Of course, you'll keep moving until you bring yourself to a stop in space, but have no fear! All you have to do to stop is rotate in the opposite direction and thrust again. In fact, by using {reversekey}, state-of-the-art technology will take care of the rotation part for you, like magic!
 
-"To move via mouse flight, you must first enable it by pressing {mouseflykey}. While mouse flight is enabled, your ship will automatically turn toward your #bmouse pointer#0, like magic! You can then thrust either with {accelkey}, as you would in keyboard flight, or you can alternatively use the #bmiddle mouse button#0 or either of the #bextra mouse buttons#0.
+"Mouse flight is an exciting new technology, and we at Exacorp are proud to include this offering as a part of your controls! Turn it on and off by simply pressing {mouseflykey}. While mouse flight is on, your ship will automatically turn toward your #bmouse pointer#0, no manual steering required! You can then thrust either with {accelkey}, as you would in keyboard flight, or as a bonus convenience, you can also use the #bmiddle mouse button#0 or either of the #bextra mouse buttons#0!
 
-"Why don't you give both systems a try? Experiment with the flight controls as much as you'd like, then fly over to where {planet} is. You see it on your screen, right? It's the planet right next to you. I've hilighted it for you on your minimap."]])
+"Why don't you give both systems a try, {player}? Experiment with the flight controls as much as you'd like, then fly over to where {planet} is. You still see it on your screen, right? Just in case you need it, I'll hilight it for you on your minimap!"]])
 
-local landing_text = _([["I see you have a great handle on the controls of your new Exacorp ship! It's a perfect fit for you, don't you think? Your control of the vessel is absolutely stunning, magnificent!
+local landing_text = _([["I see you have a great handle on the controls of your new Exacorp ship, {player}! It's a perfect fit for you, don't you think? Your control of the vessel is absolutely stunning, magnificent!
 
-"You may continue to practice flying for as long as you need. When you are ready, please land on {planet} to finalize your paperwork; you can land double-clicking on {planet} or by pressing {landkey}. I will be waiting for you at the spaceport!"]])
+"Please, {player}, practice flying for as long as you need! When you are ready to finalize your paperwork, you can land on {planet} by #bdouble-clicking#0 on it or by pressing {landkey}. I will be waiting for you at the spaceport whenever you're ready!"]])
 
 local land_text = _([[You watch as the ship – your ship – automatically guides you safely thru the atmosphere and into the planet's space port, then touches down at an empty spot reserved for you. As soon as the hatch opens and you step out, an exhausted dock worker greets you and makes you sign a form. "Just the standard waiver," she explains. After you sign, she pushes some buttons and you stare as you see robotic drones immediately getting to work checking your ship for damage and ensuring your fuel tanks are full. Noticing your expression, the worker lets out a chuckle. "First time landing, eh?" she quips. "It'll all be normal to you before long."
 
-"Ah, there you are, {player}!" the voice of the salesperson interrupts, prompting the worker to roll her eyes and walk off. You look in the direction of the voice and see the obnoxiously dressed salesperson, wearing a huge grin. "I see your Exacorp starship is serving you well. Now, if you would follow me, we can finalize that paperwork."]])
+"Welcome back to {planet}!" the voice of the salesperson interrupts, prompting the worker to roll her eyes and walk off. You look in the direction of the voice and see the obnoxiously dressed salesperson, wearing a huge grin. "How was your first trip to space as a newly up-and-coming pilot, {player}? Marvellous, isn't it? I see a bright future for you and I know your Exacorp starship will serve you well! Follow me to my office and we can finish up that paperwork and get you on your way!"]])
 
-local finish_text = _([[The salesperson makes you sign dozens of forms: tax forms, waivers, indemnity agreements, and much more that you aren't given enough time to process. When you finish, the salesperson pats you on the back. "You have made an excellent choice, {player}! I'm sure you'll be making millions of credits in no time.
+local finish_text = _([[The salesperson brings you to the tidy yet gaudy Exacorp office and makes you sign dozens of forms: tax forms, waivers, indemnity agreements, and much more that you aren't given enough time to process. When you finish, the salesperson pats you on the back. "You have made an excellent choice, {player}! I'm sure you'll be making millions of credits in no time!
 
-"In fact, I know just where to start. A gentleman at the bar by the name of Ian Structure is looking for a hired hand, and I assure you, he pays good rates! I've told him about you and he said he would be thrilled to hire you for a mission!" The salesperson offers their hand and, not wanting to be rude, you shake it. "Good luck, {player}!" the salesperson says before swiftly escorting you out of their office.
+"In fact, I know just where to start on your journey, {player}! A gentleman at the bar by the name of Ian Structure is looking for a hired hand, and I assure you, he pays good rates! I've told him about you and he said he would be thrilled to hire you for a mission!" The salesperson offers their hand and, not wanting to be rude, you shake it. "I hope to see you again, {player}!" the salesperson says before swiftly escorting you out of their office.
 
 You figure you might as well meet this man the salesperson mentioned at the #bSpaceport Bar#0 and see if the job is worthwhile.]])
 
@@ -234,8 +234,9 @@ function timer_greeting()
    tk.msg("", fmt.f(intro_text,
          {player=player.name(), shipname=player.pilot():name()}))
    tk.msg("", fmt.f(movement_text,
-         {leftkey=fmt.keyGetH("left"), rightkey=fmt.keyGetH("right"),
-            accelkey=fmt.keyGetH("accel"), reversekey=fmt.keyGetH("reverse"),
+         {player=player.name(), leftkey=fmt.keyGetH("left"),
+            rightkey=fmt.keyGetH("right"), accelkey=fmt.keyGetH("accel"),
+            reversekey=fmt.keyGetH("reverse"),
             mouseflykey=fmt.keyGetH("mousefly"), planet=start_planet:name()}))
 
    -- Create the OSD. In this case, we do this in a separate function
@@ -260,7 +261,7 @@ function timer()
       stage = 2
 
       tk.msg("", fmt.f(landing_text,
-            {planet=start_planet:name(),
+            {player=player.name(), planet=start_planet,
                target_planet_key=fmt.keyGetH("target_planet"),
                landkey=fmt.keyGetH("land")}))
       create_osd()
@@ -280,7 +281,7 @@ function land()
       return
    end
 
-   tk.msg("", fmt.f(land_text, {player=player.name()}))
+   tk.msg("", fmt.f(land_text, {player=player.name(), planet=start_planet}))
    tk.msg("", fmt.f(finish_text, {player=player.name()}))
 
    local log_text = fmt.f(misn_log_text,

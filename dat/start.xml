@@ -6,8 +6,9 @@
   <credits>8000</credits>
   <system>
    <name>Alpha Virginis</name>
-   <x>8600</x>
+   <x>8400</x>
    <y>-15600</y>
+   <dir>135</dir>
   </system>
   <mission>Tutorial</mission>
   <event>start_event</event>
