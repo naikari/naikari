@@ -1,36 +1,121 @@
 local scom = require "factions.spawn.lib.common"
+local formation = require "formation"
 
-local formation = require "scripts.formation"
+
+function add_shark(pilots)
+   scom.addPilot(pilots, "Imperial Shark", 1)
+end
+function add_lancelot(pilots)
+   scom.addPilot(pilots, "Imperial Lancelot", 1)
+end
+function add_admonisher(pilots)
+   scom.addPilot(pilots, "Imperial Admonisher", 1.25)
+end
+function add_pacifier(pilots)
+   scom.addPilot(pilots, "Imperial Pacifier", 1.5)
+end
+function add_hawking(pilots)
+   scom.addPilot(pilots, "Imperial Hawking", 1.75)
+end
+function add_peacemaker(pilots)
+   scom.addPilot(pilots, "Imperial Peacemaker", 2)
+end
 
 
 function spawn_shark()
    local pilots = {}
-   scom.addPilot(pilots, "Imperial Shark", 1)
+   add_shark(pilots)
    return pilots
 end
 function spawn_lancelot()
    local pilots = {}
-   scom.addPilot(pilots, "Imperial Lancelot", 1)
+   add_lancelot(pilots)
    return pilots
 end
 function spawn_admonisher()
    local pilots = {}
-   scom.addPilot(pilots, "Imperial Admonisher", 1.25)
+   add_admonisher(pilots)
    return pilots
 end
 function spawn_pacifier()
    local pilots = {}
-   scom.addPilot(pilots, "Imperial Pacifier", 1.5)
+   add_pacifier(pilots)
    return pilots
 end
 function spawn_hawking()
    local pilots = {}
-   scom.addPilot(pilots, "Imperial Hawking", 1.75)
+   add_hawking(pilots)
    return pilots
 end
 function spawn_peacemaker()
    local pilots = {}
-   scom.addPilot(pilots, "Imperial Peacemaker", 2)
+   add_peacemaker(pilots)
+   return pilots
+end
+
+
+function spawn_fleet_small()
+   local pilots = {}
+   pilots.__formation = formation.random_key()
+
+   add_admonisher(pilots)
+
+   for i = 1, rnd.rnd(3, 7) do
+      local r = rnd.rnd()
+      if r < 0.2 then
+         add_lancelot(pilots)
+      else
+         add_shark(pilots)
+      end
+   end
+
+   return pilots
+end
+
+
+function spawn_fleet_medium()
+   local pilots = {}
+   pilots.__formation = formation.random_key()
+
+   add_pacifier(pilots)
+
+   for i = 1, rnd.rnd(3, 7) do
+      local r = rnd.rnd()
+      if r < 0.5 then
+         add_lancelot(pilots)
+      else
+         add_shark(pilots)
+      end
+   end
+
+   return pilots
+end
+
+
+function spawn_fleet_large()
+   local pilots = {}
+   pilots.__formation = formation.random_key()
+
+   local r = rnd.rnd()
+   if r < 0.25 then
+      add_peacemaker(pilots)
+   else
+      add_hawking(pilots)
+   end
+
+   for i = 1, rnd.rnd(5, 10) do
+      local r = rnd.rnd()
+      if r < 0.1 then
+         add_pacifier(pilots)
+      elseif r < 0.3 then
+         add_admonisher(pilots)
+      elseif r < 0.8 then
+         add_lancelot(pilots)
+      else
+         add_shark(pilots)
+      end
+   end
+
    return pilots
 end
 
@@ -40,12 +125,15 @@ function create (max)
    local weights = {}
 
     -- Create weights for spawn table
-    weights[spawn_shark] = 20
-    weights[spawn_lancelot] = 16
-    weights[spawn_admonisher] = 8
-    weights[spawn_pacifier] = 4
-    weights[spawn_hawking] = 2
+    weights[spawn_shark] = 1
+    weights[spawn_lancelot] = 1
+    weights[spawn_admonisher] = 1
+    weights[spawn_pacifier] = 1
+    weights[spawn_hawking] = 1
     weights[spawn_peacemaker] = 1
+    weights[spawn_fleet_small] = 32
+    weights[spawn_fleet_medium] = 16
+    weights[spawn_fleet_large] = 8
 
    -- Create spawn table base on weights
    spawn_table = scom.createSpawnTable(weights)

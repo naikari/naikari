@@ -79,11 +79,6 @@ function scom.spawn(pilots, faction, guerilla, spawn_hook)
    for i = 1, #pilots do
       local v = pilots[i]
       local params = v.params or {}
-      if not leader then
-         if pilots.__formation ~= nil then
-            leader:memory().formation = pilots.__formation
-         end
-      end
       local pfact = params.faction or faction
       local p = pilot.add(v.pilot, pfact, origin, params.name, params)
       local mem = p:memory()
@@ -94,7 +89,14 @@ function scom.spawn(pilots, faction, guerilla, spawn_hook)
       -- 
       -- If should have a leader, set leader.
       if not pilots.__nofleet then
-         p:setLeader(leader)
+         if leader == nil then
+            leader = p
+            if pilots.__formation ~= nil then
+               leader:memory().formation = pilots.__formation
+            end
+         else
+            p:setLeader(leader)
+         end
       end
 
       -- Trigger spawn hook, if any.
