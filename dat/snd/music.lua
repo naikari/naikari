@@ -16,7 +16,7 @@ factional = {
    Empire = {"empire1", "empire2", "intro"; add_neutral = true},
    ["Congregation"] = {"sirius1", "sirius2"; add_neutral = true},
    ["Coälition"] = {"dvaered1", "dvaered2"; add_neutral = true},
-   ["Za'lek"] = {"zalek1", "zalek2"; add_neutral = true},
+   ["Alliance"] = {"zalek1", "zalek2"; add_neutral = true},
    Thurion = {"motherload", "dark_city", add_neutral = true},
    Proteron = {"heartofmachine", "imminent_threat", "ambient4", "intro"},
 }

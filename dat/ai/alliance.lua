@@ -2,12 +2,12 @@ require("ai/tpl/generic")
 require("ai/personality/patrol")
 local fmt = require "fmt"
 
--- We’ll consider the Za'lek prefer to turn a bad (i.e. battle) situation into
+-- We’ll consider the Alliance prefer to turn a bad (i.e. battle) situation into
 -- a profitable one by getting money and selling fuel if possible if the player
 -- hasn’t been too hostile in the past.
 
 -- Settings
-mem.armour_run = 75 -- Za'lek armour is pretty crap. They know this, and will dip when their shields go down.
+mem.armour_run = 75 -- Alliance armour is pretty crap. They know this, and will dip when their shields go down.
 mem.aggressive = true
 
 
@@ -15,9 +15,9 @@ function create()
    local p = ai.pilot()
    -- See if a drone
    local shiptype = p:ship():nameRaw()
-   if shiptype == "Za'lek Light Drone" or shiptype == "Za'lek Scout Drone"
-         or shiptype == "Za'lek Heavy Drone"
-         or shiptype == "Za'lek Bomber Drone" then
+   if shiptype == "Alliance Light Drone" or shiptype == "Alliance Scout Drone"
+         or shiptype == "Alliance Heavy Drone"
+         or shiptype == "Alliance Bomber Drone" then
       mem.comm_no = p_("comm_no", "No response.")
       mem.norun = true
       create_post()
@@ -66,7 +66,7 @@ end
 
 
 local taunts_offense = {
-   p_("taunt", "I will show you the power of the Za'lek fleet!"),
+   p_("taunt", "I will show you the power of the Alliance fleet!"),
    p_("taunt", "Commencing battle test by eradicating outlaw pilots."),
    p_("taunt", "Your days are over!"),
    p_("taunt", "You interfere with the progress of science!"),
@@ -77,16 +77,16 @@ local taunts_defense = {
    p_("taunt_defensive", "You just made a big mistake!"),
    p_("taunt_defensive", "You wanna do this? Have it your way."),
    p_("taunt_defensive", "How dare you?! I just got this ship customized!"),
-   p_("taunt_defensive", "Idiots! How dare you attack the Za'lek?!"),
+   p_("taunt_defensive", "Idiots! How dare you attack the Alliance?!"),
    p_("taunt_defensive", "Attacking me was a stupid mistake!"),
 }
 function taunt(target, offense)
    local p = ai.pilot()
    -- See if a drone
    local shiptype = p:ship():nameRaw()
-   if shiptype == "Za'lek Light Drone" or shiptype == "Za'lek Scout Drone"
-         or shiptype == "Za'lek Heavy Drone"
-         or shiptype == "Za'lek Bomber Drone" then
+   if shiptype == "Alliance Light Drone" or shiptype == "Alliance Scout Drone"
+         or shiptype == "Alliance Heavy Drone"
+         or shiptype == "Alliance Bomber Drone" then
       return
    end
 

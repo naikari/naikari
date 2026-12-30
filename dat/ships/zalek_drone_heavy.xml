@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Za'lek Heavy Drone">
- <base_type>Za'lek Heavy Drone</base_type>
+<ship name="Alliance Heavy Drone">
+ <base_type>Alliance Heavy Drone</base_type>
  <GFX size="45">zalek_drone_heavy</GFX>
  <GUI>neo</GUI>
  <sound>engine_zalek</sound>
@@ -10,8 +10,8 @@
  <time_mod>1</time_mod>
  <trail_generator x="-11" y="0" h="0">nebula</trail_generator>
  <trail_generator x="-11" y="0" h="0">zalekS</trail_generator>
- <fabricator>Za'lek Robotics</fabricator>
- <description>This is the Za'lek Heavy Drone. Fewer and not as crap. Not to be flown by the player.</description>
+ <fabricator>Alliance Robotics</fabricator>
+ <description>This is the Alliance Heavy Drone. Fewer and not as crap. Not to be flown by the player.</description>
  <health>
   <armour>35</armour>
  </health>

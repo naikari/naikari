@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<outfit name="Za'lek Light Drone Fighter">
+<outfit name="Alliance Light Drone Fighter">
  <general>
   <mass>10</mass>
   <price>0</price>
   <gfx_store>zalek_drone_light_fighter.webp</gfx_store>
-  <description>This tiny robotic drone built by the Za'lek is very weak by itself. However, they are compact and cheap, allowing them to be massed very easily.</description>
+  <description>This tiny robotic drone built by the Alliance is very weak by itself. However, they are compact and cheap, allowing them to be massed very easily.</description>
  </general>
  <specific type="fighter">
-  <ship>Za'lek Light Drone</ship>
+  <ship>Alliance Light Drone</ship>
  </specific>
 </outfit>

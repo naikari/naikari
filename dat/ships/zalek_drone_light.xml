@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Za'lek Light Drone">
- <base_type>Za'lek Light Drone</base_type>
+<ship name="Alliance Light Drone">
+ <base_type>Alliance Light Drone</base_type>
  <GFX size="40">zalek_drone_light</GFX>
  <GUI>neo</GUI>
  <sound>engine_zalek</sound>
@@ -10,8 +10,8 @@
  <time_mod>0.875</time_mod>
  <trail_generator x="-11" y="0" h="0">nebula</trail_generator>
  <trail_generator x="-11" y="0" h="0">zalekXS</trail_generator>
- <fabricator>Za'lek Robotics</fabricator>
- <description>This is the Za'lek Light Drone. Very weak, cheap and numerous. Not to be flown by the player.</description>
+ <fabricator>Alliance Robotics</fabricator>
+ <description>This is the Alliance Light Drone. Very weak, cheap and numerous. Not to be flown by the player.</description>
  <health>
   <armour>20</armour>
  </health>

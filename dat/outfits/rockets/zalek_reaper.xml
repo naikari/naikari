@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<outfit name="Za'lek Reaper Drone">
+<outfit name="Alliance Reaper Drone">
  <general>
   <mass>5</mass>
   <price>0</price>
-  <description>Reaper drones are the Za'lek version of other nations' torpedoes. They are reasonably fast, and hit with shattering force.</description>
+  <description>Reaper drones are the Alliance version of other nations' torpedoes. They are reasonably fast, and hit with shattering force.</description>
   <gfx_store>placeholder.webp</gfx_store>
  </general>
  <specific type="ammo">

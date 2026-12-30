@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Za'lek Demon">
+<ship name="Demon">
  <base_type>Demon</base_type>
  <GFX sx="12" sy="12">demon</GFX>
  <rarity>2</rarity>
@@ -13,8 +13,8 @@
  <trail_generator x="-10" y="-20" h="0">nebula</trail_generator>
  <trail_generator x="-30" y="8" h="0">zalek</trail_generator>
  <trail_generator x="-30" y="-8" h="0">zalek</trail_generator>
- <fabricator>Za'lek Fabricators</fabricator>
- <description>House Za'lek's ferociously-named destroyer has earned the moniker with disproportionately powerful shields and energy management, as well as size. Its handling suffers, and has poor armor like all Za'lek ships, but this comes as poor consolation to the Za'lek's enemies.</description>
+ <fabricator>Alliance Fabricators</fabricator>
+ <description>Alliance of Free Stars's ferociously-named destroyer has earned the moniker with disproportionately powerful shields and energy management, as well as size. Its handling suffers, and has poor armor like all Alliance ships, but this comes as poor consolation to the Alliance's enemies.</description>
  <health>
   <armour>400</armour>
   <armour_regen>0</armour_regen>

@@ -100,7 +100,7 @@ function srm_mil_kataka( pnt )
          _("\"We don't need your money, outsider.\""))
 end
 
--- Za'lek's military assets.
+-- Alliance's military assets.
 function zlk_mil_restricted( pnt )
    return land_military(pnt, 50,
          _("Docking sequence transmitted."),
@@ -109,7 +109,7 @@ function zlk_mil_restricted( pnt )
          _("\"Money is irrelevant.\""))
 end
 
--- Za'lek's military center.
+-- Alliance's military center.
 function zlk_ruadan( pnt )
    return land_military(pnt, 90,
          _("Docking sequence transmitted."),

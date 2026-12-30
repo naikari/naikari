@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Za'lek Hephaestus">
+<ship name="Alliance Hephaestus">
  <base_type>Hephaestus</base_type>
  <GFX size="170" sx="12" sy="12">hephaestus</GFX>
  <rarity>2</rarity>
@@ -13,8 +13,8 @@
  <trail_generator x="-60" y="-25" h="-20" always_under="1" >zalek</trail_generator>
  <trail_generator x="45" y="25" h="20">zalek</trail_generator>
  <trail_generator x="45" y="-30" h="0">zalek</trail_generator>
- <fabricator>Za'lek Fabricators</fabricator>
- <description>The crown of the House Za'lek Defense Fleet, these proud buttresses of the Za'lek's ideals frequently serve as the nerve center of a Za'lek battle fleet, thanks to their superior sensor suite. The Hephaestus is rarely-seen, but commands respect.</description>
+ <fabricator>Alliance Fabricators</fabricator>
+ <description>The crown of the Alliance of Free Stars Defense Fleet, these proud buttresses of the Alliance's ideals frequently serve as the nerve center of a Alliance battle fleet, thanks to their superior sensor suite. The Hephaestus is rarely-seen, but commands respect.</description>
  <health>
   <armour>1200</armour>
   <armour_regen>0</armour_regen>
@@ -29,8 +29,8 @@
  <slots>
   <weapon size="large" x="0" y="-20" h="0">TS257-X Spear Turret</weapon>
   <weapon size="large" x="0" y="20" h="0">TS257-X Spear Turret</weapon>
-  <weapon size="large" x="40" y="-20" h="0">Za'lek Light Drone Fighter Bay</weapon>
-  <weapon size="large" x="40" y="20" h="0">Za'lek Light Drone Fighter Bay</weapon>
+  <weapon size="large" x="40" y="-20" h="0">Alliance Light Drone Fighter Bay</weapon>
+  <weapon size="large" x="40" y="20" h="0">Alliance Light Drone Fighter Bay</weapon>
   <weapon size="large" x="-20" y="-20" h="0" />
   <weapon size="large" x="-20" y="20" h="0" />
   <weapon size="large" x="-40" y="-20" h="0" />

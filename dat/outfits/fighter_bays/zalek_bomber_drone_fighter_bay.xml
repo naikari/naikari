@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<outfit name="Za'lek Bomber Drone Fighter Bay">
+<outfit name="Alliance Bomber Drone Fighter Bay">
  <general>
   <slot>weapon</slot>
   <size>large</size>
@@ -9,7 +9,7 @@
   <description>This relatively bulky drone is built to crack open large ships from afar. It accomplishes this task admirably. Drones require no pilot, making them a safer approach in dangerous situations. They do, however, need some careful maintenance. All the tools needed to take care of them are provided with the bay.</description>
  </general>
  <specific type="fighter bay" secondary="1">
-  <ammo>Za'lek Bomber Drone Fighter</ammo>
+  <ammo>Alliance Bomber Drone Fighter</ammo>
   <delay>4</delay>
   <reload_time>240</reload_time>
   <amount>3</amount>

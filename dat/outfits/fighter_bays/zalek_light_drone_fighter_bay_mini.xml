@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<outfit name="Mini Za'lek Light Drone Fighter Bay">
+<outfit name="Mini Alliance Light Drone Fighter Bay">
  <general>
   <slot>weapon</slot>
   <size>medium</size>
   <mass>30</mass>
   <price>600000</price>
   <gfx_store>zalek_drone_light_fighter.webp</gfx_store>
-  <description>While they struggled to do so, House Za'lek successfully developed this miniaturized Za'lek Light Drone fighter bay. It can only carry two of the drones, but even so, their strength must not be underestimated.</description>
+  <description>While they struggled to do so, Alliance of Free Stars successfully developed this miniaturized Alliance Light Drone fighter bay. It can only carry two of the drones, but even so, their strength must not be underestimated.</description>
  </general>
  <specific type="fighter bay" secondary="1">
-  <ammo>Za'lek Light Drone Fighter</ammo>
+  <ammo>Alliance Light Drone Fighter</ammo>
   <delay>3</delay>
   <reload_time>180</reload_time>
   <amount>2</amount>

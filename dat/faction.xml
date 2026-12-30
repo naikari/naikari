@@ -95,7 +95,7 @@
    <enemy>Soromid</enemy>
    <enemy>Thurion</enemy>
    <enemy>Trader</enemy>
-   <enemy>Za'lek</enemy>
+   <enemy>Alliance</enemy>
   </enemies>
  </faction>
  <faction>
@@ -206,22 +206,26 @@
   <colour>silver</colour>
   <spawn>collective</spawn>
   <standing>collective</standing>
+  <allies>
+   <ally>Alliance</ally>
+  </allies>
   <enemies>
    <enemy>Empire</enemy>
    <enemy>Pirate</enemy>
   </enemies>
  </faction>
  <faction>
-  <name>Za'lek</name>
-  <ai>zalek</ai>
+  <name>Alliance</name>
+  <ai>alliance</ai>
   <known />
   <logo>zalek</logo>
   <colour>DarkRed</colour>
-  <longname>House Za'lek</longname>
+  <longname>Alliance of Free Stars</longname>
   <player>2</player>
-  <spawn>zalek</spawn>
-  <standing>zalek</standing>
+  <spawn>alliance</spawn>
+  <standing>alliance</standing>
   <allies>
+   <ally>Collective</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>

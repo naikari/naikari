@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Za'lek Diablo">
+<ship name="Alliance Diablo">
  <base_type>Diablo</base_type>
  <GFX size="170" sx="12" sy="12">diablo</GFX>
  <rarity>2</rarity>
@@ -13,8 +13,8 @@
  <trail_generator x="35" y="-10" h="0" always_under="1" >zalek</trail_generator>
  <trail_generator x="-50" y="15" h="0">zalek</trail_generator>
  <trail_generator x="-60" y="-10" h="-10" always_under="1" >zalekL</trail_generator>
- <fabricator>Za'lek Fabricators</fabricator>
- <description>This carrier is the archetypical Za'lek warship. Virtually unarmored and equipped with heavy shields, they are meant to serve as a platform for devastating drone swarms, not frontline combat.</description>
+ <fabricator>Alliance Fabricators</fabricator>
+ <description>This carrier is the archetypical Alliance warship. Virtually unarmored and equipped with heavy shields, they are meant to serve as a platform for devastating drone swarms, not frontline combat.</description>
  <health>
   <armour>1000</armour>
   <armour_regen>0</armour_regen>
@@ -29,8 +29,8 @@
  <slots>
   <weapon size="large" x="12" y="-6" h="0">TS257-X Spear Turret</weapon>
   <weapon size="large" x="12" y="6" h="0">TS257-X Spear Turret</weapon>
-  <weapon size="large" x="40" y="0" h="2">Za'lek Light Drone Fighter Bay</weapon>
-  <weapon size="large" x="25" y="0" h="2">Za'lek Light Drone Fighter Bay</weapon>
+  <weapon size="large" x="40" y="0" h="2">Alliance Light Drone Fighter Bay</weapon>
+  <weapon size="large" x="25" y="0" h="2">Alliance Light Drone Fighter Bay</weapon>
   <weapon size="large" x="0" y="0" h="7" />
   <weapon size="large" x="-15" y="0" h="7" />
   <weapon size="large" x="-33" y="0" h="7" />

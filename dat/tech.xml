@@ -68,7 +68,7 @@
   <item>FMO200-H Orca Missile Gun</item>
   <item>FMO75-S Orca Missile Gun</item>
   <item>TMO75-M Orca Missile Turret</item>
-  <item>Za'lek Reaper Launcher</item>
+  <item>Alliance Reaper Launcher</item>
   <item>BioPlasma Stinger Stage 1</item>
   <item>BioPlasma Stinger Stage X</item>
   <item>BioPlasma Claw Stage 1</item>
@@ -141,10 +141,10 @@
   <item>Drone Fighter Bay</item>
   <item>Mini Drone Fighter Bay</item>
   <item>Heavy Drone Fighter Bay</item>
-  <item>Za'lek Light Drone Fighter Bay</item>
-  <item>Mini Za'lek Light Drone Fighter Bay</item>
-  <item>Za'lek Heavy Drone Fighter Bay</item>
-  <item>Za'lek Bomber Drone Fighter Bay</item>
+  <item>Alliance Light Drone Fighter Bay</item>
+  <item>Mini Alliance Light Drone Fighter Bay</item>
+  <item>Alliance Heavy Drone Fighter Bay</item>
+  <item>Alliance Bomber Drone Fighter Bay</item>
   <item>Mercenary License</item>
   <item>Imperial Military License</item>
   <item>Makeshift Small APU</item>
@@ -332,13 +332,13 @@
   <item>Admonisher</item>
   <item>Pirate Admonisher</item>
   <item>Imperial Admonisher</item>
-  <item>Za'lek Sting</item>
+  <item>Alliance Sting</item>
   <item>Thurion Virtuosity</item>
   <item>Vigilance</item>
   <item>Coälition Vigilance</item>
   <item>Proteron Kahan</item>
   <item>Soromid Nyx</item>
-  <item>Za'lek Demon</item>
+  <item>Demon</item>
   <item>Pacifier</item>
   <item>Imperial Pacifier</item>
   <item>Thurion Apprehension</item>
@@ -351,7 +351,7 @@
   <item>Pirate Kestrel</item>
   <item>Proteron Archimedes</item>
   <item>Soromid Ira</item>
-  <item>Za'lek Mephisto</item>
+  <item>Alliance Mephisto</item>
   <item>Hawking</item>
   <item>Imperial Hawking</item>
   <item>Dogma</item>
@@ -359,11 +359,11 @@
   <item>Coälition Legion</item>
   <item>Divinity</item>
   <item>Soromid Arx</item>
-  <item>Za'lek Diablo</item>
+  <item>Alliance Diablo</item>
   <item>Proteron Watson</item>
   <item>Imperial Peacemaker</item>
   <item>Soromid Vox</item>
-  <item>Za'lek Hephaestus</item>
+  <item>Alliance Hephaestus</item>
   <item>Thurion Certitude</item>
   <item>Starbridge</item>
  </tech>

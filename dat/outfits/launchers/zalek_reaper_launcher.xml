@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<outfit name="Za'lek Reaper Launcher">
+<outfit name="Alliance Reaper Launcher">
  <general>
   <slot>weapon</slot>
   <size>medium</size>
   <mass>80</mass>
   <price>420000</price>
-  <description>This weapon stretches the term 'miniaturized drone' nearly to its breaking point. It is effectively a slimmed-down standard drone platform with almost everything replaced in favor of a huge ferromagnetohydraulic bomb. It is the Za'lek's answer to torpedoes from less advanced nations, and an eloquent answer it certainly is.</description>
+  <description>This weapon stretches the term 'miniaturized drone' nearly to its breaking point. It is effectively a slimmed-down standard drone platform with almost everything replaced in favor of a huge ferromagnetohydraulic bomb. It is the Alliance's answer to torpedoes from less advanced nations, and an eloquent answer it certainly is.</description>
   <gfx_store>zalek_reaper.webp</gfx_store>
  </general>
  <specific type="launcher" secondary="1">
-  <ammo>Za'lek Reaper Drone</ammo>
+  <ammo>Alliance Reaper Drone</ammo>
   <delay>12</delay>
   <reload_time>100</reload_time>
   <lockon>6</lockon>

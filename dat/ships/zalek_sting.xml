@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Za'lek Sting">
+<ship name="Alliance Sting">
  <base_type>Sting</base_type>
  <GFX sx="10" sy="10">sting</GFX>
  <rarity>2</rarity>
@@ -13,8 +13,8 @@
  <trail_generator x="-25" y="-15" h="-9">nebula</trail_generator>
  <trail_generator x="-25" y="7" h="7" always_under="1">zalek</trail_generator>
  <trail_generator x="-25" y="-7" h="-7" always_under="1">zalek</trail_generator>
- <fabricator>Za'lek Fabricators</fabricator>
- <description>The Sting is the smallest Za'lek ship, capable of carrying only missile launchers and miniaturized bomb drones. Stings are regularly tasked with monitoring drones to ensure that they don't go haywire, and giving them fire support from a distance.</description>
+ <fabricator>Alliance Fabricators</fabricator>
+ <description>The Sting is the smallest Alliance ship, capable of carrying only missile launchers and miniaturized bomb drones. Stings are regularly tasked with monitoring drones to ensure that they don't go haywire, and giving them fire support from a distance.</description>
  <health>
   <armour>230</armour>
   <armour_regen>0</armour_regen>

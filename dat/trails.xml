@@ -61,7 +61,7 @@
   <jumping r="0.15" g="0.8" b="0.6" a="0.85" scale="2" />
  </trail>
 
- <!-- Za'lek type of engines -->
+ <!-- Alliance type of engines -->
  <trail name="zalek">
   <type>trail_pulse</type>
   <thickness>10</thickness>
