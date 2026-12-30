@@ -12,8 +12,8 @@
  <trail_generator x="-13" y="17" h="-6" >nebula</trail_generator>
  <trail_generator x="-20" y="5" h="0" />
  <trail_generator x="-20" y="-5" h="0" />
- <fabricator>Nexus Shipyards</fabricator>
- <description>One of the prize heavy fighters of Nexus Shipyards. The Lancelot was originally a classified design for the Empire military, but its existence was revealed during an aborted test flight. Now a modified version is available for civilians, thô it doesn't quite match the original specifications. It is used by security agencies all over the universe for its reliability and availability.</description>
+ <fabricator>Seinar Fleet Systems</fabricator>
+ <description>One of the prize heavy fighters of Seinar Fleet Systems. The Lancelot was originally a classified design for the Empire military, but its existence was revealed during an aborted test flight. Now a modified version is available for civilians, thô it doesn't quite match the original specifications. It is used by security agencies all over the universe for its reliability and availability.</description>
  <health>
   <armour>60</armour>
   <armour_regen>0.25</armour_regen>

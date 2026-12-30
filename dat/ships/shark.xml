@@ -13,8 +13,8 @@
  <trail_generator x="-15" y="7" h="7" />
  <trail_generator x="-15" y="-7" h="7" />
  <trail_generator x="-15" y="0" h="-5" always_under="1" />
- <fabricator>Nexus Shipyards</fabricator>
- <description>A newer Nexus Shipyards design, the Shark is an agile light fighter designed for in-system patrolling. While it's not as capable as its larger relative, the Lancelot, it's still an effective addition to any fleet.</description>
+ <fabricator>Seinar Fleet Systems</fabricator>
+ <description>A newer Seinar Fleet Systems design, the Shark is an agile light fighter designed for in-system patrolling. While it's not as capable as its larger relative, the Lancelot, it's still an effective addition to any fleet.</description>
  <health>
   <armour>30</armour>
   <armour_regen>0.25</armour_regen>
