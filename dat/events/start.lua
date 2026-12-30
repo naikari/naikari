@@ -31,7 +31,7 @@ function create()
 
    local exp = time.get() + time.create(0, 250, 0)
    news.add("Empire", _("Celebrating the Empire"),
-         _([[Today marks the glorious 600th anniversary of the creation of the Galactic Empire, when the first great Galactic Emperor expanded humanity from our humble blue homeworld into space. That original homeworld, Romulus in the Alpha Leonis system, remains the center of the Galactic Empire to this day. There, billions of Imperial citizens gathered today to celebrate the occasion with great national pride.]]),
+         _([[Today marks the glorious 600th anniversary of the creation of the First Galactic Empire, when the first great Galactic Emperor expanded humanity from our humble blue homeworld into space. That original homeworld, Romulus in the Alpha Leonis system, remains the center of the Empire to this day. There, billions of Imperial citizens gathered today to celebrate the occasion with great national pride.]]),
          exp)
 
    var.push("music_ambient_playnext", "intro")
