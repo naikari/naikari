@@ -113,7 +113,7 @@ function attack_choose ()
    elseif class == "Fighter" then
       atk_fighter_init()
 
-   elseif class == "Light Fighter" then
+   elseif class == "Interceptor" then
       atk_fighter_init()
 
    elseif class == "Drone" then

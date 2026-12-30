@@ -47,7 +47,7 @@ equip_classOutfits_weapons["Yacht"] = {
       "FS36-U Spear Gun",
    },
 }
-equip_classOutfits_weapons["Light Fighter"] = {
+equip_classOutfits_weapons["Interceptor"] = {
       {
          num = 1;
          "FRC80-U Claw Rocket Gun",

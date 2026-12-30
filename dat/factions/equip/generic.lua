@@ -10,7 +10,7 @@ equip_classCargo = {
    ["Freighter"] = .8,
    ["Armored Transport"] = .8,
    ["Bulk Freighter"] = 0.8,
-   ["Light Fighter"] = .1,
+   ["Interceptor"] = .1,
    ["Fighter"] = .1,
    ["Bomber"] = .1,
    ["Corvette"] = .15,
@@ -64,7 +64,7 @@ equip_classOutfits_coreSystems = {
       "Exacorp ET-900 APU",
       "Intek Aegis 9801 APU",
    },
-   ["Light Fighter"] = {
+   ["Interceptor"] = {
       "Exacorp ET-200 APU",
       "Intek Aegis 2101 APU",
       "Intek Prometheus 2102 APU",
@@ -157,7 +157,7 @@ equip_classOutfits_engines = {
       "Exacorp HS-6500 Engine",
       "NGL Hauler 8000F Engine",
    },
-   ["Light Fighter"] = {
+   ["Interceptor"] = {
       "Exacorp HS-150 Engine",
       "Flex Tornado 150X Engine",
    },
@@ -244,7 +244,7 @@ equip_classOutfits_hulls = {
       "Exacorp X-72 Hull",
       "NGL Large Cargo Hull",
    },
-   ["Light Fighter"] = {
+   ["Interceptor"] = {
       "Exacorp D-2 Hull",
       "Exacorp X-2 Hull",
       "SHL Ultralight Stealth Hull",
@@ -438,7 +438,7 @@ equip_classOutfits_weapons = {
          "Ti193-X Ion-Shackle Turret",
       },
    },
-   ["Light Fighter"] = {
+   ["Interceptor"] = {
       {
          num = 1;
          "FRC80-U Claw Rocket Gun",
@@ -775,7 +775,7 @@ equip_classOutfits_utilities = {
          "Improved Power Regulator",
       },
    },
-   ["Light Fighter"] = {
+   ["Interceptor"] = {
       {
          varied = true;
          "Light Afterburner",
@@ -968,7 +968,7 @@ equip_classOutfits_structurals = {
          "Large Fuel Pod",
       },
    },
-   ["Light Fighter"] = {
+   ["Interceptor"] = {
       {
          varied = true, probability = {
             ["Steering Thrusters"] = 4,

@@ -49,7 +49,7 @@ function formation.buffer(leader)
       ["Bomber"] = 600,
       ["Fighter"] = 700,
       ["Heavy Drone"] = 800,
-      ["Light Fighter"] = 900,
+      ["Interceptor"] = 900,
       ["Drone"] = 1000,
    }
    -- Need to keep track of positions already iterated thru.
@@ -69,7 +69,7 @@ function formation.buffer(leader)
       ["Bomber"] = 1,
       ["Fighter"] = 1,
       ["Heavy Drone"] = 1,
-      ["Light Fighter"] = 1,
+      ["Interceptor"] = 1,
       ["Drone"] = 1,
    }
    for i, p in ipairs(pilots) do
