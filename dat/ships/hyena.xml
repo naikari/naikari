@@ -6,14 +6,14 @@
  <sound>engine</sound>
  <class>Interceptor</class>
  <rdr_scale>1</rdr_scale>
- <price>180000</price>
+ <price>40000</price>
  <time_mod>0.75</time_mod>
  <trail_generator x="-3" y="13" h="0">nebula</trail_generator>
  <trail_generator x="-3" y="-13" h="0">nebula</trail_generator>
  <trail_generator x="-15" y="-6" h="0">fire-thin</trail_generator>
  <trail_generator x="-15" y="6" h="0">fire-thin</trail_generator>
  <fabricator>Exacorp</fabricator>
- <description>The star product of Aerosys, the Hyena quickly has become a favorite of pirates far and wide. Not much of a fighter, nor does it pack too much of a punch, but in groups they can overcome nearly any vessel, and it's so simple to pilot that reaction time is vastly improved. While Aerosys claims that their ships are only sold to reputable pilots, it's suspected that they sell to anyone willing to pay, as it seems there are countless Hyenas among the pirate ranks.</description>
+ <description>The Hyena is the cheapest dedicated combat vessel in the galaxy and the only dedicated combat vessel manufactured by Exacorp. While some pilots derisively refer to it as "the widowmaker" because of its weak armor, others appreciate its simplicity and speed. For those wishing to start an early career as a mercenary or pirate, it is often the only viable first choice.</description>
  <health>
   <armour>25</armour>
   <armour_regen>0</armour_regen>
