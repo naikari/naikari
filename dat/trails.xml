@@ -50,7 +50,7 @@
   <ttl>0.8</ttl>
  </trail>
 
- <!-- Sirius type of engines -->
+ <!-- Congregation type of engines -->
  <trail name="sirius">
   <type>trail_wave</type>
   <thickness>10</thickness>

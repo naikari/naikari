@@ -64,7 +64,7 @@ function emp_mil_eye(pnt)
          _("\"Don't attempt to bribe an Empire official, pilot.\""))
 end
 
--- Sirius military assets.
+-- Congregation military assets.
 function srs_mil_restricted( pnt )
    return land_military(pnt, 50,
          _("Permission to land granted."),
@@ -73,7 +73,7 @@ function srs_mil_restricted( pnt )
          _("\"The faithful will never be swayed by money.\""))
 end
 
--- Sirius Mutris.
+-- Congregation Mutris.
 function srs_mil_mutris( pnt )
    return land_military(pnt, 70,
          _("Welcome to Mutris, home of Sirichana."),

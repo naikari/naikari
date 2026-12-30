@@ -91,7 +91,7 @@
    <enemy>Federation</enemy>
    <enemy>Independent</enemy>
    <enemy>Miner</enemy>
-   <enemy>Sirius</enemy>
+   <enemy>Congregation</enemy>
    <enemy>Soromid</enemy>
    <enemy>Thurion</enemy>
    <enemy>Trader</enemy>
@@ -228,15 +228,15 @@
   </enemies>
  </faction>
  <faction>
-  <name>Sirius</name>
-  <ai>sirius</ai>
+  <name>Congregation</name>
+  <ai>congregation</ai>
   <known />
   <logo>sirius</logo>
   <colour>aqua</colour>
-  <longname>House Sirius</longname>
+  <longname>Holy Congregation</longname>
   <player>3</player>
-  <spawn>sirius</spawn>
-  <standing>sirius</standing>
+  <spawn>congregation</spawn>
+  <standing>congregation</standing>
   <allies>
   </allies>
   <enemies>
@@ -258,7 +258,7 @@
  <faction>
   <name>Achack_sirius</name>
   <ai>sirius_norun</ai>
-  <display>Sirius</display>
+  <display>Congregation</display>
   <static />
   <invisible />
   <known />

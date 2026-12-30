@@ -2,14 +2,14 @@
 -- @brief Fetches an array of systems from min to max jumps away from the given
 --       system sys.
 --
--- The following example gets a random Sirius M class planet between 1 to 6 jumps away.
+-- The following example gets a random Congregation M class planet between 1 to 6 jumps away.
 --
 -- @code
 -- local planets = {} 
 -- getsysatdistance(system.cur(), 1, 6,
 --     function(s)
 --         for i, v in ipairs(s:planets()) do
---             if v:faction() == faction.get("Sirius") and v:class() == "M" then
+--             if v:faction() == faction.get("Congregation") and v:class() == "M" then
 --                 return true
 --             end
 --         end 

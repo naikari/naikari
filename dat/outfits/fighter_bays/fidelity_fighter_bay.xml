@@ -6,7 +6,7 @@
   <mass>240</mass>
   <price>930000</price>
   <gfx_store>fidelity_fighter.webp</gfx_store>
-  <description>This fighter bay allows your ship to carry three Sirius Fidelity fighters, blessed by Sirichana himself. It comes with all the equipment required for the maintenance and flight of the fighters.</description>
+  <description>This fighter bay allows your ship to carry three Fidelity fighters, blessed by Sirichana himself. It comes with all the equipment required for the maintenance and flight of the fighters.</description>
  </general>
  <specific type="fighter bay" secondary="1">
   <ammo>Fidelity Fighter</ammo>

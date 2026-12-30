@@ -1,4 +1,4 @@
-require("ai/sirius")
+require "ai/congregation"
 
 mem.norun = true
 mem.noleave = true

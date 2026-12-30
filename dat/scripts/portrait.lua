@@ -108,7 +108,7 @@ portraits_f["Coälition"] = {
    "dvaered/dv_civilian_f11.png",
 }
 
-portraits_m["Sirius"] = {
+portraits_m["Congregation"] = {
    "sirius/sirius_fyrra_m1.png",
    "sirius/sirius_fyrra_m2.png",
    "sirius/sirius_fyrra_m3.png",
@@ -120,7 +120,7 @@ portraits_m["Sirius"] = {
    "sirius/sirius_shiara_m4.png",
    "sirius/sirius_shiara_m5.png",
 }
-portraits_f["Sirius"] = {
+portraits_f["Congregation"] = {
    "sirius/sirius_fyrra_f1.png",
    "sirius/sirius_fyrra_f2.png",
    "sirius/sirius_fyrra_f3.png",
