@@ -136,8 +136,6 @@
   <item>Brigand Fighter Bay</item>
   <item>Derivative Fighter Bay</item>
   <item>Mini Derivative Fighter Bay</item>
-  <item>Fidelity Fighter Bay</item>
-  <item>Mini Fidelity Fighter Bay</item>
   <item>Drone Fighter Bay</item>
   <item>Mini Drone Fighter Bay</item>
   <item>Heavy Drone Fighter Bay</item>
@@ -301,11 +299,11 @@
   <item>Koäla</item>
   <item>Quicksilver</item>
   <item>Proteron Derivative</item>
-  <item>Fidelity</item>
+  <item>Congregation Fidelity</item>
   <item>Shaman</item>
-  <item>Preacher</item>
-  <item>Divinity</item>
-  <item>Dogma</item>
+  <item>Congregation Shaman</item>
+  <item>Congregation Divinity</item>
+  <item>Congregation Dogma</item>
   <item>Thurion Ingenuity</item>
   <item>Soromid Brigand</item>
   <item>Shark</item>
@@ -327,7 +325,7 @@
   <item>Phalanx</item>
   <item>Coälition Phalanx</item>
   <item>Pirate Phalanx</item>
-  <item>Preacher</item>
+  <item>Congregation Shaman</item>
   <item>Soromid Odium</item>
   <item>Admonisher</item>
   <item>Pirate Admonisher</item>
@@ -354,10 +352,10 @@
   <item>Alliance Mephisto</item>
   <item>Hawking</item>
   <item>Imperial Hawking</item>
-  <item>Dogma</item>
+  <item>Congregation Dogma</item>
   <item>Legion</item>
   <item>Coälition Legion</item>
-  <item>Divinity</item>
+  <item>Congregation Divinity</item>
   <item>Soromid Arx</item>
   <item>Alliance Diablo</item>
   <item>Proteron Watson</item>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Fidelity">
- <base_type>Fidelity</base_type>
+<ship name="Congregation Fidelity">
+ <base_type>Congregation Fidelity</base_type>
  <GFX size="60">fidelity</GFX>
  <rarity>2</rarity>
  <GUI>neo</GUI>
@@ -11,7 +11,7 @@
  <time_mod>0.875</time_mod>
  <trail_generator x="-13" y="0" h="0" >sirius</trail_generator>
  <fabricator>Salvation Starfleet Solutions</fabricator>
- <description>The Fidelity is the light fighter of House Congregation. While not particularly competent alone, it's often employed as a forward scout, bringing with it far deadlier allies.</description>
+ <description>The Congregation Fidelity is the light fighter of House Congregation. While not particularly competent alone, it's often employed as a forward scout, bringing with it far deadlier allies.</description>
  <health>
   <armour>45</armour>
   <armour_regen>0</armour_regen>

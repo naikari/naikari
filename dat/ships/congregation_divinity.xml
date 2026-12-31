@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Divinity">
- <base_type>Divinity</base_type>
+<ship name="Congregation Divinity">
+ <base_type>Congregation Divinity</base_type>
  <GFX size="140" sx="12" sy="12">divinity</GFX>
  <rarity>2</rarity>
  <GUI>neo</GUI>
@@ -12,7 +12,7 @@
  <trail_generator x="-52" y="5" h="0" >sirius</trail_generator>
  <trail_generator x="-52" y="-5" h="0" >sirius</trail_generator>
  <fabricator>Salvation Starfleet Solutions</fabricator>
- <description>While the Dogma is said to form the core of any Congregation fleet, few combat pilots would dismiss the significance of the Divinity. Thô not exceptionally formidable in direct combat, the Divinity's ability to field a multitude of fighters gives it unparalleled flexibility in combat, serving as a key logistical vessel in any sizable fleet.</description>
+ <description>While the Congregation Dogma is said to form the core of any Congregation fleet, few combat pilots would dismiss the significance of the Congregation Divinity. Thô not exceptionally formidable in direct combat, the Congregation Divinity's ability to field a multitude of fighters gives it unparalleled flexibility in combat, serving as a key logistical vessel in any sizable fleet.</description>
  <health>
   <armour>1400</armour>
   <armour_regen>0</armour_regen>
@@ -27,8 +27,8 @@
  <slots>
   <weapon size="large" x="20" y="0" h="0">TR186-X Razor Turret</weapon>
   <weapon size="large" x="-20" y="0" h="0">TR186-X Razor Turret</weapon>
-  <weapon size="large" x="20" y="0" h="0">Fidelity Fighter Bay</weapon>
-  <weapon size="large" x="-20" y="0" h="0">Fidelity Fighter Bay</weapon>
+  <weapon size="large" x="20" y="0" h="0" />
+  <weapon size="large" x="-20" y="0" h="0" />
   <weapon size="large" x="40" y="0" h="0" />
   <weapon size="large" x="-40" y="0" h="0" />
   <weapon size="large" x="0" y="0" h="0" />

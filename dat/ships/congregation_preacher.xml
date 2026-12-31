@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Preacher">
- <base_type>Preacher</base_type>
+<ship name="Congregation Shaman">
+ <base_type>Congregation Shaman</base_type>
  <GFX size="70" sx="10" sy="10">preacher</GFX>
  <rarity>2</rarity>
  <GUI>neo</GUI>
@@ -11,7 +11,7 @@
  <time_mod>1.25</time_mod>
  <trail_generator x="-25" y="0" h="0" >sirius</trail_generator>
  <fabricator>Salvation Starfleet Solutions</fabricator>
- <description>The Preacher, as its name implies, is the primary vessel by which House Congregation projects its message and will. Fielding a large array of weaponry, the Preacher is adept at making converts out of unbelievers.</description>
+ <description>The Congregation Shaman, as its name implies, is the primary vessel by which House Congregation projects its message and will. Fielding a large array of weaponry, the Congregation Shaman is adept at making converts out of unbelievers.</description>
  <health>
   <armour>250</armour>
   <armour_regen>0</armour_regen>

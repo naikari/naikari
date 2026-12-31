@@ -6,12 +6,12 @@ function spawn_patrol ()
    local r = rnd.rnd()
 
    if r < 0.5 then
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
    elseif r < 0.8 then
-      scom.addPilot(pilots, "Fidelity", 20)
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
    else
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
       scom.addPilot(pilots, "Shaman", 30)
    end
 
@@ -25,17 +25,17 @@ function spawn_squad ()
    local r = rnd.rnd()
 
    if r < 0.5 then
-      scom.addPilot(pilots, "Preacher", 45)
+      scom.addPilot(pilots, "Congregation Shaman", 45)
       scom.addPilot(pilots, "Shaman", 30)
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
    elseif r < 0.8 then
-      scom.addPilot(pilots, "Preacher", 45)
-      scom.addPilot(pilots, "Preacher", 45)
+      scom.addPilot(pilots, "Congregation Shaman", 45)
+      scom.addPilot(pilots, "Congregation Shaman", 45)
    else
-      scom.addPilot(pilots, "Preacher", 45)
+      scom.addPilot(pilots, "Congregation Shaman", 45)
       scom.addPilot(pilots, "Shaman", 30)
-      scom.addPilot(pilots, "Fidelity", 20)
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
    end
 
    return pilots
@@ -48,20 +48,20 @@ function spawn_capship ()
    local r = rnd.rnd()
    -- Generate the capship
    if r < 0.5 then
-      scom.addPilot(pilots, "Dogma", 165)
+      scom.addPilot(pilots, "Congregation Dogma", 165)
    else
-      scom.addPilot(pilots, "Divinity", 465)
+      scom.addPilot(pilots, "Congregation Divinity", 465)
    end
 
    -- Generate the escorts
    r = rnd.rnd()
    if r < 0.5 then
       scom.addPilot(pilots, "Shaman", 30)
-      scom.addPilot(pilots, "Fidelity", 20)
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
    else
-      scom.addPilot(pilots, "Preacher", 45)
-      scom.addPilot(pilots, "Fidelity", 20)
+      scom.addPilot(pilots, "Congregation Shaman", 45)
+      scom.addPilot(pilots, "Congregation Fidelity", 20)
    end
 
    return pilots

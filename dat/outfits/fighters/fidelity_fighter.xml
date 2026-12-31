@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<outfit name="Fidelity Fighter">
+<outfit name="Congregation Fidelity Fighter">
  <general>
   <mass>15</mass>
   <price>0</price>
   <gfx_store>fidelity_fighter.webp</gfx_store>
-  <description>The Fidelity may not be the greatest ship ever fielded by the Congregationites, but they have strength in numbers and the faith of their pilots.</description>
+  <description>The Congregation Fidelity may not be the greatest ship ever fielded by the Congregationites, but they have strength in numbers and the faith of their pilots.</description>
  </general>
  <specific type="fighter">
-  <ship>Fidelity</ship>
+  <ship>Congregation Fidelity</ship>
  </specific>
 </outfit>
