@@ -21,7 +21,7 @@ function spawn_patrol ()
       scom.addPilot(pilots, "Alliance Light Drone", 20)
       scom.addPilot(pilots, "Alliance Light Drone", 20)
    else
-      scom.addPilot(pilots, "Demon", 115)
+      scom.addPilot(pilots, "Alliance Demon", 115)
    end
 
    return pilots
@@ -50,7 +50,7 @@ function spawn_squad ()
       scom.addPilot(pilots, "Alliance Light Drone", 20)
       scom.addPilot(pilots, "Alliance Light Drone", 20)
    else
-      scom.addPilot(pilots, "Demon", 75)
+      scom.addPilot(pilots, "Alliance Demon", 75)
       scom.addPilot(pilots, "Alliance Light Drone", 20)
       scom.addPilot(pilots, "Alliance Light Drone", 20)
       scom.addPilot(pilots, "Alliance Light Drone", 20)
@@ -87,7 +87,7 @@ function spawn_capship ()
       scom.addPilot(pilots, "Alliance Bomber Drone", 30)
       scom.addPilot(pilots, "Alliance Bomber Drone", 30)
    else
-      scom.addPilot(pilots, "Demon", 75)
+      scom.addPilot(pilots, "Alliance Demon", 75)
       scom.addPilot(pilots, "Alliance Heavy Drone", 25)
       scom.addPilot(pilots, "Alliance Bomber Drone", 30)
       scom.addPilot(pilots, "Alliance Light Drone", 20)
