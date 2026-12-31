@@ -259,32 +259,4 @@
   <allies />
   <enemies />
  </faction>
- <faction>
-  <name>Achack_sirius</name>
-  <ai>sirius_norun</ai>
-  <display>Congregation</display>
-  <static />
-  <invisible />
-  <known />
-  <allies />
-  <player>0</player>
-  <standing>static</standing>
-  <enemies>
-   <enemy>Achack_mercenary</enemy>
-  </enemies>
- </faction>
- <faction>
-  <name>Achack_mercenary</name>
-  <ai>baddie_norun</ai>
-  <display>Mercenary</display>
-  <static />
-  <invisible />
-  <known />
-  <allies />
-  <player>0</player>
-  <standing>static</standing>
-  <enemies>
-   <enemy>Achack_sirius</enemy>
-  </enemies>
- </faction>
 </Factions>
